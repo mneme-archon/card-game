@@ -1,0 +1,19 @@
+/* Systems & scale: honest counts, readable phase transition, complete relic grid. */
+.mode-scale { color: var(--gold); font: 12px/1.4 'Trebuchet MS', Arial, sans-serif; margin: 4px 0; }
+.boss-phase { color: #ffe0a0; font: bold 11px/1.3 'Trebuchet MS', Arial, sans-serif; margin: 3px 0; }
+.boss-dossier { color: var(--gold); }
+.scale-strip { max-width: 100%; }
+.duel-meta > span { min-width: 0; }
+@media (min-width: 901px) {
+  .campaign-screen { padding-top: 6px; }
+  .campaign-sidebar .relic-icons { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .campaign-sidebar .relic-icons span { height: 20px; font-size: 14px; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .title-copy .wheel { padding-top: 7px; padding-bottom: 12px; }
+  .opponent-zone { height: 148px; }
+  .opponent-name { min-width: 0; }
+  .signature { font-size: 10px; line-height: 1.25; }
+  .boss-phase { font-size: 10px; }
+  .campaign-screen .boss-dossier { font-size: 10px; }
+}

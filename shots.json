@@ -1,0 +1,6 @@
+[
+  {"url":"http://localhost:3000/?shot=play&seed=7","path":"screenshots/1-play.jpg","width":1280,"height":800,"type":"jpeg","quality":82},
+  {"url":"http://localhost:3000/?shot=campaign&seed=7","path":"screenshots/2-campaign.jpg","width":1280,"height":800,"type":"jpeg","quality":82},
+  {"url":"http://localhost:3000/?shot=title&seed=7","path":"screenshots/3-title.jpg","width":1280,"height":800,"type":"jpeg","quality":82},
+  {"url":"http://localhost:3000/?shot=endings&seed=7","path":"screenshots/4-endings.jpg","width":1280,"height":800,"type":"jpeg","quality":82}
+]

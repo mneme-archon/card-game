@@ -1,0 +1,360 @@
+/* Final composition pass: keep the whole rooftop readable in an 800px frame. */
+.backdrop > svg {
+  display: block;
+}
+.sr-only {
+  top: 0;
+  left: 0;
+}
+.title-rivals > div {
+  width: 54px;
+  min-width: 0;
+}
+.title-rivals .portrait {
+  width: 100%;
+}
+.sky-clock > small {
+  display: block;
+  color: #e0d6b9;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: .4px;
+}
+.counter-box small {
+  font-size: 11px;
+  color: #ebd4ff;
+  letter-spacing: .6px;
+}
+.table-note {
+  font-size: 11px;
+  color: #e1bba6;
+}
+.table-note .safe {
+  color: #ebd4ff;
+}
+.table-note > span:last-child {
+  color: #d3d7c2;
+}
+/* Solid ink only under the scale copy; the surrounding sky stays open. */
+.scale-strip {
+  background: #0b1d29;
+}
+.title-copy .scale-strip {
+  flex-wrap: nowrap;
+  gap: 10px;
+  white-space: nowrap;
+}
+.title-copy .scale-strip span {
+  width: auto;
+}
+.ending-track {
+  margin: 10px auto 0;
+  max-width: 310px;
+}
+.ending-track-empty {
+  margin-top: 10px;
+  color: var(--muted);
+  font: 10px 'Trebuchet MS', Arial, sans-serif;
+}
+.ending-rivals {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 12px;
+  padding: 10px 12px 8px;
+  margin-top: 12px;
+  background: #0b1d29;
+  border-top: 1px solid #7f8b7366;
+  border-bottom: 1px solid #7f8b7366;
+}
+.ending-rivals figure {
+  margin: 0;
+  text-align: center;
+  min-width: 0;
+}
+.ending-rivals .portrait {
+  display: block;
+  height: 63px;
+  width: 58px;
+  margin: auto;
+}
+.ending-rivals figcaption {
+  margin-top: 4px;
+  color: var(--paper);
+  font: 10px/1.3 'Trebuchet MS', Arial, sans-serif;
+}
+@media (min-width: 601px) and (min-height: 650px) {
+  .topbar {
+    height: 60px;
+  }
+  .opponent-zone {
+    height: 175px;
+  }
+  .sky-clock .eclipse {
+    height: 150px;
+  }
+  .sky-clock .eclipse svg {
+    height: 151px;
+  }
+  .sky-clock .eclipse-label b {
+    font-size: 14px;
+  }
+  .intent-card {
+    min-height: 100px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+  .intent-copy h3 {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 31px;
+  }
+  .intent-copy h3 b {
+    font-size: 36px;
+  }
+  .hand-layout {
+    height: 242px;
+    padding-top: 10px;
+  }
+  .hand .card {
+    height: 239px;
+  }
+  .hand .card-art {
+    height: 108px;
+  }
+  .duel-bottom {
+    margin-top: 9px;
+  }
+  .play-screen > .wheel {
+    padding: 4px 0;
+  }
+  .duel-meta {
+    padding-top: 10px;
+    padding-bottom: 5px;
+  }
+  .player-zone {
+    margin-top: 8px;
+  }
+  .title-screen {
+    padding-top: 14px;
+  }
+  .title-copy {
+    padding-top: 10px;
+  }
+  .title-copy h1 {
+    margin-top: 7px;
+    margin-bottom: 8px;
+  }
+  .mechanic {
+    margin-bottom: 12px;
+  }
+  .title-copy .scale-strip {
+    padding: 9px 0;
+  }
+  .title-copy .wheel {
+    padding-top: 12px;
+    padding-bottom: 20px;
+  }
+  .conditions {
+    margin-top: 11px;
+  }
+  .title-right > .eclipse {
+    height: 134px;
+    margin-top: -25px;
+  }
+  .title-right > .eclipse svg {
+    height: 143px;
+  }
+  .title-rivals {
+    height: 70px;
+    margin-top: 3px;
+  }
+  .title-rivals .portrait {
+    height: 61px;
+  }
+  .mode-panel {
+    margin-top: 8px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+  }
+  .difficulty-note {
+    padding: 6px 0;
+  }
+  .title-gallery {
+    height: 233px;
+    margin-top: 12px;
+  }
+  .sample-fan {
+    padding-top: 12px;
+    gap: 12px;
+  }
+  .sample-fan .card {
+    width: 158px;
+    min-width: 158px;
+    height: 200px;
+    margin: 0;
+  }
+  .sample-fan .card-art {
+    height: 80px;
+  }
+  .campaign-screen,
+  .endings-screen {
+    padding-top: 18px;
+  }
+  .campaign-screen {
+    padding-bottom: 0;
+  }
+  .section-heading {
+    margin-bottom: 15px;
+  }
+  .section-heading h2 {
+    margin-top: 3px;
+    margin-bottom: 4px;
+    font-size: 35px;
+  }
+  .campaign-screen .section-heading {
+    margin-bottom: 11px;
+  }
+  .rival-row {
+    height: 60px;
+  }
+  .rival-cell .portrait {
+    height: 58px;
+  }
+  .ladder-columns {
+    padding-bottom: 8px;
+  }
+  .ledger-stat,
+  .feat-box {
+    padding: 10px 13px;
+  }
+  .ledger-stat > b {
+    margin: 3px 0;
+  }
+  .relic-icons {
+    margin-top: 7px;
+    margin-bottom: 7px;
+  }
+  .feat-box .feat:nth-of-type(n + 5) {
+    display: none;
+  }
+  .campaign-screen > .scale-strip {
+    margin-top: 10px;
+    padding: 7px 0;
+  }
+  .ending-illustration {
+    height: 102px;
+  }
+  .ending-illustration .eclipse {
+    height: 110px;
+  }
+  .ending-illustration .eclipse svg {
+    height: 130px;
+  }
+  .ending-panel h3 {
+    font-size: 38px;
+    margin: 2px 0;
+  }
+  .ending-panel h4 {
+    font-size: 22px;
+    margin-bottom: 9px;
+  }
+  .ending-panel > p {
+    min-height: 42px;
+  }
+  .ending-condition {
+    padding: 8px 5px;
+    margin: 9px 0;
+  }
+  .ending-panel .ending-narrative {
+    margin-top: 10px;
+    min-height: 40px;
+  }
+  .ending-panel > button {
+    margin-top: 8px;
+  }
+  .ending-panel {
+    padding-bottom: 14px;
+  }
+  .endings-screen > .scale-strip {
+    margin-top: 10px;
+    padding: 9px 0;
+  }
+}
+@media (min-width: 601px) and (max-width: 1050px) {
+  .sample-fan {
+    gap: 0;
+  }
+  .sample-fan .card {
+    width: 132px;
+    min-width: 132px;
+    margin: 0 -10px;
+  }
+}
+@media (min-width: 601px) and (max-width: 800px) {
+  .sky-clock .eclipse-label b {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .sky-clock > small {
+    font-size: 10px;
+    max-width: 190px;
+    margin: 0 auto;
+  }
+  .counter-box small {
+    font-size: 10px;
+  }
+  .intent-copy {
+    min-width: 0;
+  }
+  .intent-copy p {
+    font-size: 11px;
+  }
+  .counter-pips {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .table-note {
+    font-size: 10px;
+  }
+  .title-copy .scale-strip {
+    gap: 8px;
+    font-size: 11px;
+    justify-content: space-between;
+  }
+  .title-copy .scale-strip b {
+    font-size: 15px;
+  }
+  .title-copy .scale-strip span {
+    width: auto;
+  }
+  .title-gallery .card {
+    height: 200px;
+  }
+  .hand .card {
+    height: 231px;
+  }
+  .hand .card-art {
+    height: 100px;
+  }
+  .ending-rivals {
+    gap: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .ending-rivals figcaption {
+    font-size: 9px;
+  }
+}
+@media (max-width: 600px) {
+  .title-copy .scale-strip {
+    gap: 5px;
+    justify-content: space-between;
+    font-size: 10px;
+  }
+  .title-copy .scale-strip b {
+    font-size: 14px;
+  }
+  .ending-rivals {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

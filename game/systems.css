@@ -1,0 +1,102 @@
+/* Systems pass: readable information hierarchy, not a hidden second decision. */
+.scale-strip,
+.title-copy .scale-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  white-space: normal;
+}
+.scale-strip span,
+.title-copy .scale-strip span { width: auto; white-space: nowrap; }
+.title-copy .scale-strip { display: grid; grid-template-columns: repeat(3, max-content); justify-content: start; }
+.title-rivals { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; height: auto; }
+.title-rivals > div { width: auto; }
+.title-rivals .portrait { height: auto; width: 100%; }
+.title-rivals span { font-size: 9px; }
+.ending-rivals { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.ending-rivals .portrait { width: 100%; max-width: 58px; }
+.codex-tabs, .codex-filters { flex-wrap: wrap; }
+.omen-screen { padding: 48px 40px; max-width: 1200px; margin: auto; }
+.omen-screen h2 { margin: 12px 0; }
+.omen-screen > p { color: var(--muted); }
+.omen-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 30px 0; }
+.omen-choices button { padding: 26px 20px; text-align: left; min-height: 230px; background: #102733; border-top: 3px solid var(--gold); }
+.omen-choices button > span { color: var(--gold); font-size: 22px; }
+.omen-choices h3 { margin: 22px 0 12px; font-size: 24px; font-weight: normal; }
+.omen-choices p { min-height: 68px; color: #d3dbcb; }
+.omen-choices b { display: block; margin-top: 24px; color: var(--gold); }
+.omen-screen .scale-strip { margin-top: 30px; }
+.duel-meta { gap: 8px; flex-wrap: wrap; letter-spacing: .3px; }
+.duel-meta > span:last-child { font-size: 11px; }
+.duel-systems { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; margin: 6px 0; font: 11px/1.35 'Trebuchet MS', Arial, sans-serif; }
+.duel-systems > div { padding: 7px 10px; border: 1px solid #657463; background: #0b1d29; }
+.duel-systems b, .duel-systems span { display: block; }
+.active-omen b { color: var(--gold); }
+.resonance b { color: var(--suit); }
+.duel-systems span { color: #d8dfd1; margin-top: 2px; }
+.intent-queue { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px 12px; padding: 7px 12px; background: #0a1c28; border: 1px solid #657463; border-top: none; font: 12px/1.4 'Trebuchet MS', Arial, sans-serif; }
+.intent-queue b { color: var(--suit); }
+.intent-queue span { color: #d5d6c5; font-size: 11px; }
+.phase-name { color: var(--gold); font: 19px/1.25 Georgia, serif; margin: 2px 0 5px; }
+.phase-name b { white-space: nowrap; }
+.sky-clock .eclipse-label { display: none; }
+.sky-clock .eclipse, .sky-clock .eclipse svg { height: 110px; }
+.sky-clock > small { font: 11px/1.3 'Trebuchet MS', Arial, sans-serif; letter-spacing: 0; }
+.play-screen > .wheel { display: none; }
+@media (min-width: 601px) {
+  .play-screen { padding: 0 24px; }
+  .opponent-zone { height: 158px; }
+  .sky-clock .eclipse, .sky-clock .eclipse svg { height: 104px; }
+  .portrait-frame { width: 94px; min-width: 94px; }
+  .opponent-identity { gap: 12px; }
+  .opponent-name h2 { margin-bottom: 3px; }
+  .signature { margin-top: 5px; }
+  .intent-card { min-height: 88px; padding: 7px 14px; }
+  .intent-copy h3 { font-size: 28px; line-height: 1.1; }
+  .intent-copy h3 b { font-size: 32px; }
+  .counter-pips { margin: 4px 0; }
+  .table-note { margin: 5px 0; padding: 0; }
+  .player-zone { margin-top: 6px; }
+  .player-status { min-height: 64px; }
+  .hand-layout { height: 226px; padding-top: 8px; }
+  .hand .card { height: 215px; }
+  .hand .card-art { height: 78px; }
+  .hand .card-rules { font-size: 10px; line-height: 1.25; }
+  .duel-bottom { margin-top: 4px; min-height: 30px; }
+  .duel-message { font-size: 11px; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .duel-meta { padding: 7px 0 3px; }
+  .duel-meta > span:last-child { flex-basis: auto; font-size: 11px; }
+  .opponent-zone { grid-template-columns: 1.3fr 1fr; height: 155px; gap: 12px; }
+  .rival-folio { display: none; }
+  .portrait-frame { width: 76px; min-width: 76px; }
+  .opponent-name h2 { font-size: 24px; }
+  .signature { font-size: 11px; }
+  .intent-copy p { font-size: 11px; }
+  .intent-copy .eyebrow { font-size: 9px; }
+  .intent-icon { font-size: 30px; min-width: 50px; }
+  .table-note { font-size: 10px; gap: 8px; }
+  .intent-queue { padding: 6px 9px; }
+  .intent-queue b { font-size: 12px; }
+  .intent-queue span { font-size: 10px; }
+  .hand-layout { height: 220px; }
+  .hand .card { height: 211px; }
+  .hand .card-art { height: 71px; }
+  .hand .card-rules { padding: 4px 6px; }
+  .duel-bottom button { padding: 6px 10px; }
+  .ending-rivals { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .title-rivals span { font-size: 8px; }
+  .title-copy .scale-strip { gap: 6px 14px; }
+}
+@media (max-width: 600px) {
+  .title-copy .scale-strip { grid-template-columns: repeat(3, 1fr); }
+  .ending-rivals { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .title-rivals { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .omen-screen { padding: 24px 14px; }
+  .omen-choices { grid-template-columns: 1fr; }
+  .omen-choices button { min-height: 150px; }
+  .duel-systems { grid-template-columns: 1fr; }
+  .opponent-zone { height: 185px; }
+  .intent-queue { font-size: 11px; }
+}

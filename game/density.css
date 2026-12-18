@@ -1,0 +1,151 @@
+/* Fifth pass — engraved objects, an inhabited sky, a complete campaign atlas. */
+.backdrop > svg { object-fit: cover; }
+.backdrop g[fill="#d6ac69"] { opacity: .5; }
+.card {
+  border-color: color-mix(in srgb, var(--suit) 65%, #d7b679);
+  background: linear-gradient(128deg, #53605a, #112733 19%, #10232e 68%, #565144);
+  box-shadow: 0 8px 14px #010b13aa, inset 0 0 0 2px #0a1d28, inset 0 0 0 3px #c5b67e88;
+}
+.card::after { background: linear-gradient(118deg, transparent 16%, #f6d79614 34%, #bae5ed0e 42%, transparent 55%, #d4b8e211 76%, transparent 88%); }
+.card-art { overflow: hidden; background: #112935; border: 1px solid #b1a37666; border-radius: 32% 32% 3px 3px / 15% 15% 3px 3px; }
+.card-art svg { display: block; }
+.card-name { text-shadow: 0 1px 3px #000; }
+.card-rules { color: #e0e3d4; }
+.temper-seal { right: 3px; bottom: 4px; box-shadow: 0 0 0 2px #10232e; }
+.card-back { background: repeating-linear-gradient(45deg, #dbc18810 0 1px, transparent 1px 8px), radial-gradient(ellipse, #35515b, #102532 70%); box-shadow: 0 3px 8px #020d17; }
+.card-back::after { content: ''; position: absolute; inset: 8px; border: 1px solid #b5a16a77; border-radius: 50%; }
+.intent-card { background: linear-gradient(105deg, #203b45f5, #0b1c2af5 75%); box-shadow: inset 0 0 25px #a0a07b0c; }
+.intent-queue { border-left: 3px solid var(--suit); }
+.duel-systems > div { background: linear-gradient(100deg, #1b303b, #0b1d29); }
+.player-status { background: linear-gradient(90deg, #0b1d29e8, #102b36d9); padding: 3px 12px; border-top: 1px solid #72847366; }
+.sky-clock { background: radial-gradient(ellipse, #d9af6c0c, transparent 70%); }
+.ending-panel { background: linear-gradient(135deg, #284048f5, #0b1d29f5 55%, #303a35ee); border-top: 2px solid #bda272; }
+.ending-illustration { background: radial-gradient(ellipse, #bba06c12, transparent 70%); }
+.ending-rivals { background: linear-gradient(90deg, #162f3c, #0b1d29, #263a3e); }
+.title-rivals > div { border-bottom: 1px solid #aa956555; }
+.title-right .mode-panel { background: linear-gradient(135deg, #20343cf5, #0b1d29f2); box-shadow: 0 8px 30px #03121b66; }
+@media (min-width: 601px) {
+  .opponent-zone { grid-template-columns: 1.35fr .7fr .7fr; height: 150px; }
+  .portrait-frame { width: 125px; min-width: 125px; }
+  .portrait-frame > span { left: 48px; }
+  .hand-layout { height: 238px; padding-top: 6px; }
+  .hand .card { height: 230px; }
+  .hand .card-art { height: 98px; }
+  .hand .card-rules { font-size: 10px; line-height: 1.3; }
+  .duel-bottom { margin-top: 3px; }
+  .campaign-screen { padding: 14px 30px 0; }
+  .ladder-layout { grid-template-columns: minmax(0, 1fr) 210px; gap: 16px; }
+  .ladder { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; align-content: start; min-width: 0; }
+  .ladder-columns { grid-column: 1 / -1; grid-template-columns: 1.2fr repeat(3, 1fr); padding: 0; height: 23px; min-width: 0; }
+  .ladder-columns > span { min-width: 0; }
+  .ladder-columns small { display: inline; margin-left: 4px; }
+  .rival-row { height: 76px; grid-template-columns: 1.2fr repeat(3, minmax(0, 1fr)); border: 1px solid #71817399; position: relative; overflow: hidden; min-width: 0; }
+  .rival-cell { gap: 5px; align-items: center; min-width: 0; flex-direction: column; position: relative; padding-left: 40px; justify-content: center; }
+  .rival-cell .portrait { position: absolute; left: -8px; bottom: 0; width: 62px; height: 74px; opacity: .9; border: 0; }
+  .rival-cell > div { position: relative; padding: 3px; background: #0d2633c9; z-index: 1; }
+  .rival-cell h3 { font-size: 14px; line-height: 1.15; }
+  .rival-cell p { white-space: normal; font-size: 9px; line-height: 1.2; }
+  .rival-number { font-size: 7px; letter-spacing: .4px; }
+  .bell-cell { min-width: 0; padding: 3px 2px; gap: 3px; }
+  .bell-cell::before { color: #d3c295; font-size: 7px; letter-spacing: .3px; }
+  .bell-cell:nth-child(2)::before { content: 'I · ARRIVAL'; }
+  .bell-cell:nth-child(3)::before { content: 'II · SHORTER SKY'; }
+  .bell-cell:nth-child(4)::before { content: 'III · IRON NIGHT'; }
+  .bell-cell .stars { font-size: 12px; letter-spacing: 1px; }
+  .bell-cell > b { font-size: 7px; letter-spacing: .3px; }
+  .bell-cell > small { display: block; color: #bccbc1; font-size: 8px; line-height: 1.3; }
+  .bell-cell.locked { opacity: .8; }
+  .bell-cell.locked .stars { font-size: 8px; color: #b4c2b7; }
+  .boss-row { border-color: #d6bb82; background: linear-gradient(90deg, #534b35, #1a303b); }
+  .ledger-stat, .feat-box { background: linear-gradient(130deg, #223944f5, #0d2430f5); }
+  .campaign-screen > .scale-strip { margin-top: 10px; justify-content: space-between; }
+  .ending-rivals { gap: 8px; }
+  .ending-rivals .portrait { height: 76px; max-width: 70px; }
+  .ending-rivals figcaption { font-size: 10px; }
+  .sample-fan .card { height: 215px; }
+  .sample-fan .card-art { height: 93px; }
+  .title-gallery { height: 248px; }
+}
+@media (min-width: 901px) {
+  .play-screen .duel-meta { padding-top: 6px; padding-bottom: 3px; }
+  .play-screen .player-status { min-height: 60px; }
+  .play-screen .player-zone { margin-top: 3px; }
+  .play-screen .opponent-zone { height: 138px; }
+  .sky-clock .eclipse, .sky-clock .eclipse svg { height: 87px; }
+  .sky-clock .clock-track { margin-top: 4px; margin-bottom: 4px; }
+  .rival-cell { padding-left: 48px; }
+  .rival-cell .portrait { width: 69px; left: -4px; }
+  .title-rivals .portrait { height: 57px; }
+  .title-rivals span { font-size: 9px; }
+  .campaign-sidebar { min-width: 0; }
+  .campaign-sidebar .relic-icons { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 3px; }
+  .campaign-sidebar .relic-icons span { height: 23px; font-size: 16px; min-width: 0; }
+  .campaign-sidebar .feat:nth-of-type(n + 4) { display: none; }
+  .ending-illustration { height: 102px; }
+  .ending-illustration .eclipse { height: 110px; }
+  .ending-illustration .eclipse svg { height: 130px; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .opponent-zone { grid-template-columns: 1.4fr .9fr .55fr; height: 148px; gap: 10px; }
+  .portrait-frame { width: 90px; min-width: 90px; }
+  .portrait-frame > span { left: 34px; }
+  .opponent-identity { gap: 9px; }
+  .opponent-name h2 { font-size: 23px; }
+  .opponent-name .eyebrow { font-size: 8px; letter-spacing: 1px; }
+  .rival-folio { display: block; min-width: 0; }
+  .rival-folio p { font-size: 10px; line-height: 1.25; }
+  .backs { height: 66px; }
+  .card-back { width: 35px; height: 54px; margin: 0 -12px; }
+  .sky-clock .eclipse, .sky-clock .eclipse svg { height: 95px; }
+  .phase-name { font-size: 17px; }
+  .sky-clock > small { font-size: 10px; }
+  .hand .card { height: 222px; }
+  .hand .card-art { height: 81px; }
+  .hand .card-rules { font-size: 10px; padding: 2px 0; }
+  .hand-layout { height: 230px; }
+  .card-type { font-size: 8px; }
+  .campaign-screen { padding: 10px 20px 0; }
+  .ladder-layout { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  .ladder { gap: 6px 10px; }
+  .rival-row { height: 70px; grid-template-columns: 1.2fr repeat(3, minmax(0, 1fr)); }
+  .rival-cell h3 { font-size: 12px; }
+  .rival-cell p { font-size: 8px; }
+  .rival-cell .portrait { width: 56px; height: 68px; }
+  .bell-cell > b { font-size: 6px; }
+  .bell-cell > small { font-size: 7px; }
+  .bell-cell::before { font-size: 6px; }
+  .campaign-sidebar { grid-template-columns: 1fr 1.4fr; gap: 10px; }
+  .campaign-sidebar .feat-box { display: none; }
+  .campaign-sidebar .ledger-stat { padding: 5px 10px; }
+  .campaign-sidebar .ledger-stat p { display: none; }
+  .campaign-sidebar .ledger-stat > b { font-size: 20px; margin: 2px 0; }
+  .relic-icons { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; margin: 3px 0 0; }
+  .relic-icons span { font-size: 10px; height: 10px; line-height: 8px; }
+  .campaign-screen > .scale-strip { margin-top: 6px; padding: 4px 0; gap: 10px; }
+  .campaign-screen .section-heading { margin-bottom: 7px; }
+  .campaign-screen .section-heading p { font-size: 11px; }
+  .ending-rivals { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; }
+  .ending-rivals .portrait { height: 53px; }
+  .ending-rivals figcaption { font-size: 8px; }
+  .ending-condition { min-height: 50px; }
+  .ending-panel > p { min-height: 58px; }
+  .ending-panel .ending-narrative { min-height: 40px; }
+  .endings-screen { padding-bottom: 0; }
+  .endings-screen .ending-illustration { height: 85px; }
+  .endings-screen .ending-illustration .eclipse svg { height: 110px; }
+  .endings-screen .ending-panel h3 { font-size: 33px; }
+  .endings-screen .section-heading { margin-bottom: 10px; }
+  .title-gallery { height: 245px; margin-left: 0; margin-right: 0; }
+  .sample-fan { width: 74%; }
+  .sample-fan .card { margin: 0 -7px; width: 106px; min-width: 106px; }
+  .sample-fan .card-art { height: 90px; }
+  .gallery-note { width: 65px; flex-shrink: 0; letter-spacing: .4px; }
+  .gallery-note b { font-size: 30px; }
+  .gallery-note small { font-size: 7px; letter-spacing: 0; white-space: nowrap; }
+  .gallery-note button { font-size: 8px; }
+  .title-rivals span { font-size: 7px; letter-spacing: 0; }
+}
+@media (max-width: 600px) {
+  .ladder { display: grid; gap: 7px; }
+  .rival-row { border-bottom: 1px solid #71817377; }
+}

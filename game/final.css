@@ -1,0 +1,194 @@
+/* Seventh pass: printed field guides, readable state, and a complete atlas. */
+.system-title { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.system-title small { color: #b5c4bd; font-size: 9px; white-space: nowrap; }
+.duel-systems .system-detail { display: block; color: #c4cfc1; font-size: 10px; line-height: 1.35; margin-top: 3px; }
+.duel-systems > div { padding: 7px 10px; background: #102632; }
+.duel-systems > div > span { font-size: 12px; }
+.chain-ladder { display: flex; gap: 7px; margin-top: 5px; }
+.duel-systems .chain-ladder span { display: inline-block; flex: 1; padding: 3px 6px; border: 1px solid #7a8d7c66; color: #bacabd; margin: 0; }
+.chain-ladder b { display: inline; }
+.duel-systems .chain-ladder .current { color: #fff0c9; border-color: var(--suit); background: #4a4261; box-shadow: inset 0 -2px var(--suit); }
+.duel-systems .chain-ladder .reached { color: #e2d8ed; }
+.card.temper-chiming { --temper: #ffd175; }
+.card.temper-vigilant { --temper: #91e4dd; }
+.temper-chiming .temper-seal, .temper-vigilant .temper-seal { color: var(--temper); border: 2px solid var(--temper); background: #142a38; box-shadow: 0 0 9px #e1d78a55; }
+.temper-chiming .card-type, .temper-vigilant .card-type { color: var(--temper); border-bottom: 1px solid var(--temper); }
+.temper-chiming .card-art { border-color: #ffd175b0; }
+.temper-vigilant .card-art { border-color: #91e4ddb0; }
+.temper-chiming .temper-seal { border-radius: 50% 50% 20% 20%; }
+.temper-vigilant .temper-seal { border-radius: 25% 25% 45% 45%; }
+/* Keep the rules off the skyline, not merely over a translucent roof. */
+.title-copy .conditions, .mode-panel { background: #102632; }
+.title-gallery .gallery-note { background: #0c202c; padding: 9px 10px; border-top: 1px solid #a9946d; }
+.gallery-note small { display: block; font: bold 16px/1.5 'Trebuchet MS', Arial, sans-serif; letter-spacing: .3px; color: #ffe3a8; white-space: nowrap; }
+.gallery-note small span { display: block; font: 8px/1.8 'Trebuchet MS', Arial, sans-serif; letter-spacing: .5px; }
+.title-gallery { height: 248px; }
+.title-copy .wheel { padding-top: 5px; padding-bottom: 8px; }
+.title-copy .scale-strip { padding-top: 7px; padding-bottom: 7px; }
+.title-copy .conditions { margin-top: 5px; }
+.mode-scale { margin: 2px 0; }
+/* A dossier grid: each portrait leads three actual bell encounters. */
+.ladder-columns { display: flex; justify-content: space-between; color: #d6cfab; font: 9px/1.4 'Trebuchet MS', Arial, sans-serif; letter-spacing: 1px; }
+.rival-row { border-left: 3px solid var(--rival); background: linear-gradient(100deg, #18333df5, #0d2430f5); }
+.bell-modifier { display: block; color: #d5c59c; font: 7px/1.3 'Trebuchet MS', Arial, sans-serif; white-space: nowrap; letter-spacing: 0; }
+.campaign-omen-count { border: 1px solid #87927588; background: #102632; padding: 6px 10px; font: 10px/1.35 'Trebuchet MS', Arial, sans-serif; }
+.campaign-omen-count b { color: #e8c785; display: block; }
+.campaign-omen-count span { color: #c7d0c1; display: block; margin-top: 3px; }
+/* The endings are rulebook plates, with art confined to its own header cell. */
+main.endings-screen { padding-top: 10px; }
+.endings-screen .section-heading { margin-bottom: 8px; }
+.endings-screen .section-heading h2 { font-size: 30px; margin: 2px 0; }
+.endings-screen .section-heading p { font-size: 12px; }
+.ending-panels { gap: 20px; }
+.ending-panel { padding: 9px 18px 10px; text-align: left; background: linear-gradient(120deg, #203b44, #0c202d 85%); }
+.loss-panel { background: linear-gradient(120deg, #30343e, #0c202d 85%); }
+.archive-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 65px; }
+.archive-heading > div:first-child { min-width: 0; }
+.archive-heading .eyebrow { font-size: 9px; letter-spacing: 1.2px; }
+.endings-screen .ending-panel h3 { margin: 3px 0 1px; font-size: 32px; line-height: 1; }
+.endings-screen .ending-panel h4 { font-size: 18px; margin: 3px 0 0; }
+.endings-screen .ending-illustration { flex: 0 0 130px; height: 64px; overflow: hidden; }
+.endings-screen .ending-illustration .eclipse { width: 140px; height: 75px; margin: -12px -5px 0; }
+.endings-screen .ending-illustration .eclipse svg { height: 90px; }
+.ending-glyph { bottom: 0; }
+.endings-screen .ending-panel > p.archive-rule { min-height: 30px; font: 11px/1.4 'Trebuchet MS', Arial, sans-serif; margin: 5px 0; color: #d4ddd0; }
+.ending-panel .ending-condition { padding: 4px 8px; min-height: 0; font: 11px/1.35 'Trebuchet MS', Arial, sans-serif; margin: 5px 0 6px; background: #071b28; }
+.ending-metrics { letter-spacing: 1px; font-size: 9px; }
+.ending-metrics span:last-child { text-align: right; }
+.ending-metrics b { font-size: 16px; margin-top: 2px; }
+.ending-panel .ending-track { max-width: none; margin: 5px 0 6px; }
+.ending-track-empty { margin: 5px 0; }
+.field-label { color: #e3ca94; font: bold 9px/1.3 'Trebuchet MS', Arial, sans-serif; letter-spacing: 1.4px; margin-bottom: 3px; }
+.phase-table { padding: 6px 10px; background: #0a1d29; border: 1px solid #72836a88; }
+.phase-table > div:not(.field-label) { display: grid; grid-template-columns: 112px 1fr; gap: 6px; border-top: 1px solid #66817644; padding: 3px 0; font: 11px/1.3 'Trebuchet MS', Arial, sans-serif; color: #cdd7c8; }
+.phase-table b { font-weight: normal; color: #efd7a0; white-space: nowrap; }
+.phase-table i { font-style: normal; color: #e6c78c; }
+.phase-table > small { display: block; color: #adbdba; font: 10px/1.3 'Trebuchet MS', Arial, sans-serif; }
+.archive-wheel { padding: 5px 0; }
+.archive-wheel .wheel { padding: 0; margin: 0; border: 0; }
+.archive-wheel .wheel-node { padding: 0; gap: 4px; flex-direction: row; }
+.archive-wheel .wheel-node span { font-size: 18px; }
+.archive-wheel .wheel-node b { font-size: 10px; }
+.archive-wheel .wheel-node small, .archive-wheel .wheel-caption { display: none; }
+.archive-wheel .wheel-node i { font-size: 12px; }
+.archive-wheel > p { font: 10px/1.3 'Trebuchet MS', Arial, sans-serif; color: #c7d1c4; margin: 3px 0 0; }
+.archive-boss { border-top: 1px solid #a9966966; padding: 5px 0; font: 11px/1.3 'Trebuchet MS', Arial, sans-serif; color: #cdd6c7; }
+.archive-boss > b { display: block; font-size: 9px; letter-spacing: 1px; color: #e8c785; margin-bottom: 2px; }
+.archive-boss span { display: block; }
+.archive-counts { display: flex; justify-content: space-between; padding: 5px 0; border-top: 1px solid #83947a88; border-bottom: 1px solid #83947a88; font: 9px/1.3 'Trebuchet MS', Arial, sans-serif; color: #bac9bd; }
+.archive-counts b { color: #f0d7a4; font-size: 13px; margin-right: 3px; }
+.archive-action { display: flex; align-items: center; gap: 12px; padding-top: 7px; }
+.archive-action button { min-width: 145px; padding: 6px 12px; }
+.archive-action em { font: italic 12px/1.3 Georgia, serif; color: #bccac1; }
+.endings-screen .ending-rivals { margin-top: 8px; padding: 5px 10px; }
+.endings-screen .ending-rivals .portrait { height: 48px; }
+.endings-screen .ending-rivals figcaption { margin-top: 2px; font-size: 9px; }
+.endings-screen > .scale-strip { margin-top: 6px; padding: 5px 0; }
+@media (min-width: 901px) {
+  .title-screen { padding-top: 9px; }
+  .title-copy { padding-top: 4px; }
+  .title-gallery { margin-top: 8px; }
+  .play-screen .opponent-zone { height: 150px; }
+  .play-screen .opponent-identity { align-self: start; padding-top: 2px; }
+  .play-screen .opponent-name h2 { font-size: 26px; line-height: 1.1; margin: 2px 0 3px; }
+  .play-screen .opponent-name .health-heading b { font-size: 26px; }
+  .play-screen .signature { font-size: 10px; line-height: 1.25; margin-top: 3px; }
+  .play-screen .boss-phase { font-size: 10px; line-height: 1.2; margin: 2px 0; }
+  .play-screen .backs { height: 96px; }
+  .play-screen .rival-folio p { font-size: 12px; line-height: 1.3; margin-top: 4px; }
+  .play-screen .duel-meta { padding-top: 2px; padding-bottom: 0; }
+  .play-screen .duel-systems > div { padding-top: 3px; padding-bottom: 3px; }
+  .play-screen .hand-layout { height: 217px; }
+  .play-screen .hand .card { height: 211px; }
+  .play-screen .hand .card-art { height: 80px; }
+  .play-screen .player-status { min-height: 54px; padding-top: 0; padding-bottom: 0; }
+  .play-screen .player-status .health-heading b { font-size: 24px; }
+  .play-screen .duel-bottom { margin-top: 2px; }
+  .campaign-sidebar { gap: 8px; }
+  .campaign-sidebar .ledger-stat { padding: 7px 12px; }
+  .campaign-sidebar .ledger-stat p { display: none; }
+  .campaign-sidebar .ledger-stat > b { font-size: 26px; }
+  .campaign-sidebar .ledger-stat > span { font-size: 9px; }
+  .campaign-sidebar .relic-icons { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; margin: 5px 0; }
+  .campaign-sidebar .relic-icons span { height: 18px; font-size: 14px; line-height: 16px; }
+  .campaign-sidebar .feat-box { padding: 7px 12px; }
+  .campaign-sidebar .feat { padding: 0; margin-top: 6px; }
+  .campaign-sidebar .feat-box > button { padding: 5px 0; }
+  .campaign-sidebar .feat-box > .eyebrow { font-size: 9px; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .system-title small { font-size: 8px; }
+  .system-title { gap: 4px; }
+  .duel-systems { grid-template-columns: 1fr 1.15fr; gap: 8px; margin: 4px 0; }
+  .duel-systems > div { padding: 6px 8px; }
+  .duel-systems > div > span { font-size: 11px; }
+  .duel-systems .system-detail { font-size: 9px; }
+  .duel-systems .chain-ladder span { padding: 3px; font-size: 9px; }
+  .chain-ladder { gap: 4px; }
+  .play-screen .duel-meta { padding: 4px 0 2px; }
+  .play-screen .opponent-zone { grid-template-columns: 1.35fr 1fr; height: 140px; }
+  .play-screen .opponent-identity { align-self: start; padding-top: 3px; }
+  .play-screen .opponent-name h2 { line-height: 1.1; margin: 2px 0 3px; }
+  .play-screen .opponent-name .health-heading b { font-size: 26px; }
+  .play-screen .signature { font-size: 10px; line-height: 1.25; margin-top: 3px; }
+  .play-screen .boss-phase { margin: 2px 0; font-size: 9px; }
+  .play-screen .rival-folio { display: none; }
+  .play-screen .intent-card { min-height: 82px; }
+  .play-screen .player-status { min-height: 54px; padding-top: 0; padding-bottom: 0; }
+  .hand-layout { height: 223px; }
+  .hand .card { height: 217px; }
+  .hand .card-rules { font-size: 10px; line-height: 1.3; }
+  .hand .card-art { height: 75px; }
+  .title-copy .wheel { padding: 5px 0 8px; }
+  .gallery-note { width: 112px; padding: 5px !important; }
+  .gallery-note small { font-size: 14px; letter-spacing: 0; }
+  .gallery-note small span { font-size: 7px; letter-spacing: 0; }
+  .gallery-note.right { width: 88px; }
+  .sample-fan { flex: 1; min-width: 0; width: auto; }
+  .sample-fan .card { width: 106px; min-width: 106px; margin: 0 -8px; }
+  .title-gallery { height: 245px; }
+  .title-copy .scale-strip { gap: 6px 14px; }
+  .title-copy .conditions { margin-top: 3px; }
+  .campaign-screen .rival-row { height: 60px; }
+  .campaign-screen .bell-cell { gap: 1px; }
+  .campaign-screen .campaign-sidebar { gap: 5px; }
+  .campaign-sidebar { grid-template-columns: 1fr 1.4fr 1fr; }
+  .campaign-sidebar .feat-box { display: block; padding: 5px 8px; }
+  .campaign-sidebar .feat { padding: 0; margin-top: 3px; }
+  .campaign-sidebar .feat:nth-of-type(n + 2) { display: none; }
+  .campaign-sidebar .feat small { font-size: 8px; }
+  .campaign-sidebar .feat b { font-size: 10px; }
+  .campaign-sidebar .feat-box > button { font-size: 9px; padding: 3px 0; }
+  .campaign-omen-count { grid-column: 1 / -1; padding: 3px 8px; display: flex; gap: 12px; font-size: 9px; }
+  .campaign-omen-count span { margin: 0; }
+  .bell-modifier { font-size: 6px; }
+  .endings-screen { padding: 10px 20px 0; }
+  .ending-panels { gap: 12px; }
+  .ending-panel { padding: 9px 12px; }
+  .archive-heading .eyebrow { font-size: 7px; letter-spacing: .4px; }
+  .endings-screen .ending-illustration { flex-basis: 85px; }
+  .endings-screen .ending-illustration .eclipse { width: 110px; margin-left: -12px; }
+  .endings-screen .ending-panel h4 { font-size: 17px; }
+  .phase-table { padding: 5px 7px; }
+  .phase-table > div:not(.field-label) { grid-template-columns: 90px 1fr; font-size: 10px; }
+  .phase-table > small { font-size: 9px; }
+  .archive-rule { min-height: 45px !important; }
+  .archive-wheel .wheel-node b { font-size: 9px; }
+  .archive-wheel .wheel-node { gap: 2px; }
+  .archive-counts { font-size: 7px; }
+  .archive-counts b { font-size: 11px; }
+  .archive-action button { min-width: 110px; }
+  .archive-action em { font-size: 10px; }
+  .endings-screen .ending-rivals { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .endings-screen .ending-rivals .portrait { height: 42px; }
+  .endings-screen .ending-rivals figcaption { font-size: 7px; }
+}
+@media (max-width: 600px) {
+  .system-title { flex-wrap: wrap; }
+  .ending-panels { grid-template-columns: 1fr; }
+  .endings-screen .ending-panel { padding: 12px; }
+  .title-gallery .gallery-note { display: block; width: 100px; }
+  .title-gallery .gallery-note.right { display: none; }
+  .sample-fan { overflow: hidden; }
+  .campaign-omen-count { margin-top: 8px; }
+}
